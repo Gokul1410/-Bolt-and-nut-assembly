@@ -1,4 +1,4 @@
-# -Bolt-and-nut-assembly
+# Bolt and nut assembly
 
 ## Name: Gokul C
 ## Reg No: 212223240040
